@@ -1,0 +1,7 @@
+{
+  "name": "Probashi Bangladesh Exchange Sheba",
+  "description": "A high-security, professional mobile financial wallet platform for Bangladeshis, featuring KYC verification, multi-method money exchange (bKash, Nagad, Binance, PayPal), and a comprehensive admin management panel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
